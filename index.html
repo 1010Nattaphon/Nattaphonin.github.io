@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ชื่อของคุณ | Portfolio</title>
+  <style>
+    :root { --main: #2563eb; --text: #1f2937; --muted: #6b7280; --bg: #f9fafb; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Sarabun", system-ui, sans-serif; color: var(--text); background: var(--bg); line-height: 1.7; }
+    header { text-align: center; padding: 80px 20px 60px; background: #fff; }
+    header img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 20px; }
+    header h1 { font-size: 2.2rem; }
+    header p { color: var(--muted); margin-top: 8px; }
+    .btn { display: inline-block; margin-top: 20px; padding: 10px 24px; background: var(--main); color: #fff; border-radius: 999px; text-decoration: none; }
+    section { max-width: 900px; margin: 0 auto; padding: 50px 20px; }
+    h2 { margin-bottom: 20px; color: var(--main); }
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .skills span { background: #e0e7ff; padding: 6px 14px; border-radius: 8px; font-size: 0.95rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .card { background: #fff; border-radius: 12px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+    .card img { width: 100%; border-radius: 8px; margin-bottom: 12px; }
+    .card a { color: var(--main); text-decoration: none; font-weight: 600; }
+    .timeline div { border-left: 3px solid var(--main); padding: 0 0 24px 18px; }
+    .timeline strong { display: block; }
+    footer { text-align: center; padding: 30px; color: var(--muted); background: #fff; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="profile/pae2.jpg" alt="รูปโปรไฟล์">
+    <h1>ณัฐพล วัฒนกิจ</h1>
+    <p>กำลังศึกษา ชั้นปีที่ 3 สาขาวิชาภูมิสารสนเทศ</p>
+    <a class="btn" href="6714931010@rbrb.ac.th">ช่องทางการติดต่อ</a>
+    <p>เบอร์ติดต่อ 064 061 9295</p> <p>อีเมล 6714931010@rbru.ac.th</p>
+  </header>
+
+  <section>
+    <h2>ข้อมูลของฉัน</h2>
+    <p>ปัจจุบันศึกษาระดับปริญาตรี (ชั้นปีที่ 3)</p>
+    <p>หลักสูตรวิทยาศาสตรบัณฑิต สาขาวิชาภูมิสารสนเทศ</p>
+    <p>คณะเทคโนโลยีดิจิทัล มหาวิทยาลัยราชภัฎรำไพพรรณี</p>
+  </section>
+
+<section>
+  <h2>ทักษะ</h2>
+  <div class="skills">
+    <span><img src="logo/Q.png" alt="QGIS" width="24"> QGIS ปานกลางถึงดีมาก</span>
+    <span><img src="logo/VSC.png" alt="Visual Studio Code" width="24"> Visual Studio Code ดี</span>
+    <span><img src="logo/geeg.png" alt="Google Earth Engine" width="24"> Google Earth Engine ดี</span>
+    <span><img src="logo/excel.png" alt="Microsoft Excel" width="24"> Microsoft Excel ดี (ทำ pivot table ได้)</span>
+    <span><img src="logo/word.png" alt="Microsoft Word" width="24"> Microsoft Word ดี</span>
+  </div>
+</section>
+
+  <section>
+   <h2>ผลงาน</h2>
+<div class="grid">
+  <a class="card" href="project1.html">
+    <img src="auccdata/Aucc.png" alt="ผลงาน 1">
+    <h3>เข้าร่วมแข่งขันการประชุมวิชาการระดับปริญญาตรีด้านคอมพิวเตอร์แห่งเอเชีย</h3>
+    <p>ผู้แข่งขันประเภท โปสเตอร์</p>
+    <span class="more">ดูรายละเอียด →</span>
+  </a>
+
+</div>
+
+<style>
+  .card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+  }
+  .more { color: #2563eb; font-weight: 500; }
+</style>
+
+
+<div class="grid">
+  <a class="card" href="project2.html">
+    <img src="DTI/dtii4.jpg" alt="ผลงาน 2">
+    <h3>การฝึกอบรมหลักสูตรผลิตกำลังคนทักษะสูงด้านการสร้างแบบจำลองและการจำลองที่ใช้ในอุตสาหกรรมป้องกันประเทศ จัดโดยสถาบันเทคโนโลยีป้องกันประเทศ</h3>
+    <p>ผู้อบรม</p>
+    <span class="more">ดูรายละเอียด →</span>
+  </a>
+
+</div>
+
+<style>
+  .card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+  }
+  .more { color: #2563eb; font-weight: 500; }
+</style>
+
+
+ <div class="grid">
+  <a class="card" href="project3.html">
+    <img src="Suav/logo.jpg" alt="ผลงาน 2">
+    <h3>ลงพื้นที่สำรวจภาคสนามด้วยอากาศยานไร้คนขับ (UAV/Drone) ณ โรงเรียนเตรียมทหาร จังหวัดนครนายก </h3>
+    <p>ผู้สนับสนุนการถ่ายภาพ</p>
+    <span class="more">ดูรายละเอียด →</span>
+  </a>
+
+</div>
+
+<style>
+  .card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+  }
+  .more { color: #2563eb; font-weight: 500; }
+</style>
+
+  <footer>
+    <p>© 2026 ณัฐพล วัฒนกิจ · 6714931010@rbru.ac.th</p>
+  </footer>
+
+</body>
+</html>
